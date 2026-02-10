@@ -52,6 +52,10 @@ Gene signature scores are computed for the following programs (based on Campinot
 - Medullary TEC (mTEC)
 - Type I / II / III interferon response
 
+## Data Availability
+
+Raw and processed data are available at GEO: [GSE315892](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE315892)
+
 ## Input Data
 
 The analysis expects these directories in the project root:
