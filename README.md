@@ -26,22 +26,6 @@ The full analysis is in `Thymus-EPCAM-analysis.Rmd` and follows these steps:
 9. **Statistical Testing** - Odds ratio analysis and GLMM for cluster membership differences between genotypes
 10. **Pathway Analysis** - ReactomeGSA pathway enrichment with t-test comparison of WT vs KO pathway scores
 
-## Identified Cell Types
-
-| Cluster | Identity |
-|---------|----------|
-| 0 | mTEC3 |
-| 1 | mTEC2 |
-| 2 | Mature cTEC |
-| 3 | mTEC1 |
-| 4 | Postnatal Progenitor (PNP) |
-| 5 | Immature cTEC |
-| 6 | Early Progenitors |
-| 7 | Transient Amplifying Progenitors (TAP) |
-| 8 | PNP |
-| 9 | Residual |
-| 10 | Proliferating cTEC |
-
 ## Gene Signatures
 
 Gene signature scores are computed for the following programs (based on Campinoti et al., 2020):
@@ -89,6 +73,3 @@ Open `Thymus-EPCAM-analysis.Rmd` in RStudio and run the chunks sequentially, or 
 rmarkdown::render("Thymus-EPCAM-analysis.Rmd")
 ```
 
-## Author
-
-Vinothkumar Rajan
